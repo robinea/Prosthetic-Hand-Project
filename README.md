@@ -1,8 +1,8 @@
-# Digital Engineering Analysis of an e-NABLE Prosthetic Hand
+## Digital Engineering Analysis of a Prosthetic Hand
 
 ## Project Overview
 
-This project presents an independent digital engineering analysis of a publicly available e-NABLE prosthetic hand design. It examines 21 STL models to understand their geometry, identify possible mechanical functions, and investigate how individual components may contribute to the design.
+This project presents a digital engineering study of a prosthetic hand mechanism. It examines 21 STL models to understand their geometry, identify possible mechanical functions, and investigate how individual components may contribute to the overall mechanism.
 
 The project focuses on digital inspection, geometric interpretation, and technical documentation. It does not involve physical printing, manufacturing, purchasing components, physical assembly, or physical testing.
 
@@ -17,7 +17,7 @@ The project focuses on digital inspection, geometric interpretation, and technic
 
 ## Project Scope
 
-The analysis covers 21 STL files from the original design:
+The analysis covers 21 STL files:
 
 **Structural components**
 - `palm.stl`
@@ -58,7 +58,7 @@ The finger-grip mould is treated as a separate auxiliary accessory rather than a
 
 The project follows a digital inspection and documentation workflow:
 
-1. **STL collection:** Download and extract the original STL models.
+1. **STL collection:** Download and extract the STL models.
 2. **Model inspection:** Open each model in a 3D mesh viewer.
 3. **View capture:** Examine components from useful angles and save screenshots.
 4. **Geometric observation:** Identify visible shapes, openings, slots, grooves, and connection features.
@@ -109,7 +109,7 @@ Prosthetic-Hand-Project/
 │   └── STL inspection screenshots
 │
 ├── Engineering-Analysis/
-│   └── overall-engineering-analysis.md
+│   └── engineering-analysis.md
 │
 └── README.md
 ```
@@ -125,6 +125,7 @@ This is a digital geometry and engineering interpretation project. It does not i
 - Confirmed assembly-level motion simulation.
 
 Some proposed mechanical functions and component relationships remain interpretations because the models were primarily examined individually rather than through a verified complete assembly.
+
 ## Detailed Engineering Analysis
 
 The complete engineering analysis is available here:
@@ -132,6 +133,7 @@ The complete engineering analysis is available here:
 [Read the Overall Engineering Analysis](Engineering-Analysis/engineering-analysis.md)
 
 The individual component reports are available in the `Documentation` folder, and the corresponding visual inspection screenshots are stored in the `Images` folder.
+
 ## Project Outcome
 
-The project brings together the digital inspection of 21 STL models, visual evidence, geometric observations, and mechanical interpretations. It provides an organized technical record of the components and explores how their features may contribute to the structure, articulation, and actuation of the prosthetic hand design.
+The project brings together the digital inspection of 21 STL models, visual evidence, geometric observations, and mechanical interpretations. It provides an organized technical record of the components and explores how their features may contribute to the structure, articulation, and actuation of the prosthetic hand mechanism.
