@@ -1,12 +1,12 @@
-# Overall Engineering Analysis of an e-NABLE Prosthetic Hand
+# Overall Engineering Analysis of a Prosthetic Hand
 
 ## 1. Introduction
 
-This report brings together the findings from the digital inspection of 21 STL components belonging to a publicly available e-NABLE prosthetic hand design.
+This report brings together the findings from the digital inspection of 21 STL components of a prosthetic hand mechanism.
 
 The objective is to understand the geometry of the individual parts, examine their possible mechanical roles, and develop an overall interpretation of how the components may contribute to the structure, articulation, and actuation of the prosthetic hand.
 
-The analysis is based on individual STL models and screenshots captured from different viewing angles. It is an independent digital engineering study, not a reconstruction or verification of the original complete assembly.
+The analysis is based on individual STL models and screenshots captured from different viewing angles. It focuses on geometric observations and engineering interpretations rather than reconstruction or verification of a complete assembly.
 
 ## 2. Structural Components
 
@@ -138,15 +138,16 @@ Its filename and geometry suggest that it is an auxiliary forming or shaping acc
 
 The available views do not reveal a clear finger-shaped cavity, so its precise function remains uncertain.
 
-## ## 8. Overall Mechanical Interpretation
+## 8. Overall Mechanical Interpretation
 
 The examined components can be understood as several interconnected mechanical groups. The palm, palm mesh, and gauntlet appear to form the main structural support, helping position and support the hand assembly. The finger phalanx, thumb phalanx, and fingertip components represent the articulated elements that form the fingers and thumb.
 
 The knuckle components and whippletree may provide joint interfaces and mechanisms for distributing movement or force. The gripper box and thumb tensioner appear to serve actuation-related roles, potentially guiding or positioning elements involved in finger and thumb movement. Pins, the wrist cap, retention clip, and swivel pin appear to provide connection, positioning, pivoting, or retention functions. The finger-grip mould represents an auxiliary component that may support the shaping of finger-grip elements.
 
-At the system level, the design appears to combine a central supporting structure with articulated finger and thumb components, connection hardware, and actuation-related elements. Together, these components suggest a mechanical arrangement intended to support hand movement and gripping functions.
+At the system level, the components appear to combine a central supporting structure with articulated finger and thumb components, connection hardware, and actuation-related elements. Together, these components suggest a mechanical arrangement intended to support hand movement and gripping functions.
 
 These interpretations are based on the visible STL geometries. The exact force paths, joint constraints, component compatibility, and complete assembly relationships have not been verified.
+
 ## 9. Engineering Observations
 
 Several recurring design characteristics were identified across the STL collection:
@@ -157,7 +158,7 @@ Several recurring design characteristics were identified across the STL collecti
 4. **Force-management geometry:** The whippletree and thumb tensioner suggest mechanisms related to force distribution and tendon positioning.
 5. **Region-specific design:** The different pin and phalanx variants suggest that some components are designed for particular locations rather than universal use.
 
-These observations provide a basis for understanding the design's mechanical organization without assuming that every proposed function has been confirmed.
+These observations provide a basis for understanding the mechanical organization of the prosthetic hand without assuming that every proposed function has been confirmed.
 
 ## 10. Limitations
 
@@ -181,4 +182,4 @@ The digital analysis of the 21 STL models reveals a collection of components wit
 
 The structural components provide a likely foundation for the hand, while the phalanges, fingertips, and knuckle elements suggest an articulated finger and thumb system. The pins and retention features appear to support positioning and connection, while the whippletree, gripper box, and thumb tensioner suggest additional linkage and actuation-related functions.
 
-The project demonstrates how digital mesh inspection, geometric observation, and engineering interpretation can be used to study an existing mechanical design. It provides an organized technical record of the components while clearly distinguishing visible evidence from unverified functional assumptions.
+The project demonstrates how digital mesh inspection, geometric observation, and engineering interpretation can be used to study a mechanical system. It provides an organized technical record of the components while clearly distinguishing visible evidence from unverified functional assumptions.
